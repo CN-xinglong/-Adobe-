@@ -1,4 +1,4 @@
-# -Adobe-
+# Fuck Adobe
 关闭ps警告弹窗
 # Adobe 联网控制（Windows 防火墙）
 
